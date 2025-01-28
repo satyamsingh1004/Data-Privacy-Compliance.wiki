@@ -3,6 +3,8 @@
 * HIPAA compliance is the process of protecting and securing protected health information (PHI)
 * Goals of HIPAA compliance Protect patient privacy, Secure electronic health records, Improve insurance portability
 
+* PHI includes a very wide set of personally identifiable health and health-related data, including insurance and billing information, diagnosis data, clinical care data, and lab results such as images and test results.
+
 ### HIPAA compliance requirements 
 * Implement policies for using and disclosing PHI
 * Limit unnecessary access to PHI
