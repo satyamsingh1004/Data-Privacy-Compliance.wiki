@@ -15,4 +15,7 @@
 
 * For detailed information about how you can use AWS for the processing and storage of health information, see the whitepaper [Architecting for HIPAA Security and Compliance on Amazon Web Services](https://docs.aws.amazon.com/whitepapers/latest/architecting-hipaa-security-and-compliance-on-aws/architecting-hipaa-security-and-compliance-on-aws.pdf).
 
+This whitepaper has been archived. For the latest technical information on HIPAA
+Compliance and AWS, see the HIPAA Eligible Services Reference.https://aws.amazon.com/compliance/hipaa-eligible-services-reference/
+
 
