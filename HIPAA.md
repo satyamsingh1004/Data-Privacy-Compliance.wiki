@@ -10,4 +10,9 @@
 * Conduct ongoing risk assessments
 * Implement risk management to ensure PHI security
 
+***
+
+
+* For detailed information about how you can use AWS for the processing and storage of health information, see the whitepaper [Architecting for HIPAA Security and Compliance on Amazon Web Services](https://docs.aws.amazon.com/whitepapers/latest/architecting-hipaa-security-and-compliance-on-aws/architecting-hipaa-security-and-compliance-on-aws.pdf).
+
 
